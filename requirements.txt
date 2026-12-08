@@ -1,0 +1,9 @@
+streamlit>=1.42,<2
+scikit-learn==1.6.1
+numpy>=2.0,<2.4
+pandas==2.2.3
+scipy>=1.14,<1.17
+joblib>=1.4,<2
+xgboost>=3.0,<4
+dill>=0.3.8,<0.5
+shap>=0.47,<0.55
